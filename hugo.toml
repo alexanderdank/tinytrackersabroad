@@ -1,4 +1,3 @@
-baseURL = "http://localhost:1313/"
-title = "My Website"
-theme = "ananke"
-locale = "en-US"
+baseURL = "https://tinytrackersabroad.com/"
+languageCode = "en-us"
+title = "Tiny Trackers Abroad"
