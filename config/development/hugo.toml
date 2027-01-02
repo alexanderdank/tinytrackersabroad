@@ -1,1 +1,4 @@
 baseURL = "https://dev.tinytrackersabroad.com/"
+
+[params]
+  robots = "noindex, nofollow"

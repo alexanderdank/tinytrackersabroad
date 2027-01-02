@@ -1,0 +1,16 @@
+locale = "en-us"
+label = "English"
+weight = 1
+title = "Tiny Trackers Abroad"
+
+[params]
+  displayName = "EN"
+  isoCode = "en-us"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "Family travel, nature and little adventures around the world."
+
+[params.author]
+  name = "Tiny Trackers Abroad"
+  headline = "Family travel, nature and little adventures around the world"
+  bio = "We are a family exploring nature, wild places and kid-friendly adventures around the world."

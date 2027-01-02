@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Pastel green hills, pine trees and a soft sun">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FCF6"/>
+      <stop offset="55%" stop-color="#E9F6E9"/>
+      <stop offset="100%" stop-color="#D8EEDD"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D3EAD6"/>
+      <stop offset="100%" stop-color="#BFE0C6"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B7DCBF"/>
+      <stop offset="100%" stop-color="#9BCDA8"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8CC29C"/>
+      <stop offset="100%" stop-color="#6FA986"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#74AF89"/>
+      <stop offset="100%" stop-color="#5C9873"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <!-- soft sun -->
+  <circle cx="1220" cy="235" r="118" fill="#FBEBD2" opacity="0.95"/>
+  <circle cx="1220" cy="235" r="160" fill="#FBEBD2" opacity="0.28"/>
+
+  <!-- gentle clouds -->
+  <g fill="#FFFFFF" opacity="0.72">
+    <ellipse cx="330" cy="210" rx="120" ry="34"/>
+    <ellipse cx="410" cy="190" rx="85" ry="30"/>
+    <ellipse cx="255" cy="192" rx="70" ry="24"/>
+    <ellipse cx="930" cy="140" rx="95" ry="26"/>
+    <ellipse cx="1000" cy="126" rx="62" ry="22"/>
+  </g>
+
+  <!-- distant birds -->
+  <g fill="none" stroke="#6F9C7E" stroke-width="4" stroke-linecap="round" opacity="0.6">
+    <path d="M700 250 q14 -14 28 0 q14 -14 28 0"/>
+    <path d="M780 290 q10 -10 20 0 q10 -10 20 0"/>
+    <path d="M640 300 q9 -9 18 0 q9 -9 18 0"/>
+  </g>
+
+  <!-- layered hills -->
+  <path d="M0 560 C 220 470, 430 470, 650 540 C 850 604, 1080 470, 1320 500 C 1450 516, 1540 545, 1600 560 L1600 900 L0 900 Z" fill="url(#hillFar)"/>
+  <path d="M0 640 C 180 570, 420 560, 620 620 C 820 680, 1010 590, 1210 590 C 1390 590, 1510 630, 1600 650 L1600 900 L0 900 Z" fill="url(#hillMid)"/>
+  <path d="M0 720 C 200 660, 460 650, 700 700 C 920 746, 1120 690, 1340 688 C 1480 686, 1560 710, 1600 725 L1600 900 L0 900 Z" fill="url(#hillNear)"/>
+  <path d="M0 800 C 260 760, 520 770, 780 790 C 1020 808, 1260 770, 1600 800 L1600 900 L0 900 Z" fill="url(#hillFront)"/>
+
+  <!-- pine trees -->
+  <g>
+    <!-- left cluster -->
+    <g transform="translate(170 610)">
+      <rect x="-6" y="0" width="12" height="64" fill="#4E7E5C"/>
+      <polygon points="0,-120 -42,-20 42,-20" fill="#4E8A67"/>
+      <polygon points="0,-84 -34,0 34,0" fill="#5C9A78"/>
+      <polygon points="0,-50 -27,24 27,24" fill="#6BA888"/>
+    </g>
+    <g transform="translate(250 640) scale(0.78)">
+      <rect x="-6" y="0" width="12" height="64" fill="#4E7E5C"/>
+      <polygon points="0,-120 -42,-20 42,-20" fill="#4E8A67"/>
+      <polygon points="0,-84 -34,0 34,0" fill="#5C9A78"/>
+      <polygon points="0,-50 -27,24 27,24" fill="#6BA888"/>
+    </g>
+    <g transform="translate(95 665) scale(0.62)">
+      <rect x="-6" y="0" width="12" height="64" fill="#4E7E5C"/>
+      <polygon points="0,-120 -42,-20 42,-20" fill="#4E8A67"/>
+      <polygon points="0,-84 -34,0 34,0" fill="#5C9A78"/>
+      <polygon points="0,-50 -27,24 27,24" fill="#6BA888"/>
+    </g>
+    <!-- right cluster -->
+    <g transform="translate(1400 620) scale(0.95)">
+      <rect x="-6" y="0" width="12" height="64" fill="#4E7E5C"/>
+      <polygon points="0,-120 -42,-20 42,-20" fill="#4E8A67"/>
+      <polygon points="0,-84 -34,0 34,0" fill="#5C9A78"/>
+      <polygon points="0,-50 -27,24 27,24" fill="#6BA888"/>
+    </g>
+    <g transform="translate(1485 650) scale(0.72)">
+      <rect x="-6" y="0" width="12" height="64" fill="#4E7E5C"/>
+      <polygon points="0,-120 -42,-20 42,-20" fill="#4E8A67"/>
+      <polygon points="0,-84 -34,0 34,0" fill="#5C9A78"/>
+      <polygon points="0,-50 -27,24 27,24" fill="#6BA888"/>
+    </g>
+    <g transform="translate(1310 660) scale(0.55)">
+      <rect x="-6" y="0" width="12" height="64" fill="#4E7E5C"/>
+      <polygon points="0,-120 -42,-20 42,-20" fill="#4E8A67"/>
+      <polygon points="0,-84 -34,0 34,0" fill="#5C9A78"/>
+      <polygon points="0,-50 -27,24 27,24" fill="#6BA888"/>
+    </g>
+  </g>
+
+  <!-- little winding trail -->
+  <path d="M760 900 C 720 840, 860 810, 820 755 C 790 712, 860 690, 900 660" fill="none" stroke="#F3F7E9" stroke-width="26" stroke-linecap="round" opacity="0.75"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Pastel green hills and trees">
+  <defs>
+    <linearGradient id="fsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7FCF5"/>
+      <stop offset="100%" stop-color="#DCEFE0"/>
+    </linearGradient>
+    <linearGradient id="fhill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBE6D0"/>
+      <stop offset="100%" stop-color="#B4DBBE"/>
+    </linearGradient>
+    <linearGradient id="fhill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ECFAB"/>
+      <stop offset="100%" stop-color="#7DB890"/>
+    </linearGradient>
+    <linearGradient id="fhill3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6FA986"/>
+      <stop offset="100%" stop-color="#5A9572"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#fsky)"/>
+  <circle cx="1180" cy="250" r="130" fill="#FBEBD2" opacity="0.9"/>
+  <g fill="#FFFFFF" opacity="0.75">
+    <ellipse cx="360" cy="200" rx="130" ry="36"/>
+    <ellipse cx="450" cy="180" rx="90" ry="30"/>
+    <ellipse cx="900" cy="150" rx="100" ry="28"/>
+  </g>
+  <path d="M0 520 C 220 430, 470 430, 700 520 C 900 598, 1130 470, 1360 495 C 1480 508, 1560 530, 1600 545 L1600 900 L0 900 Z" fill="url(#fhill1)"/>
+  <path d="M0 640 C 230 570, 450 570, 660 630 C 870 690, 1060 600, 1280 600 C 1440 600, 1550 640, 1600 660 L1600 900 L0 900 Z" fill="url(#fhill2)"/>
+  <path d="M0 770 C 280 720, 540 730, 800 755 C 1060 780, 1300 730, 1600 765 L1600 900 L0 900 Z" fill="url(#fhill3)"/>
+  <g transform="translate(260 650)">
+    <rect x="-7" y="0" width="14" height="72" fill="#4E7E5C"/>
+    <polygon points="0,-140 -48,-22 48,-22" fill="#4E8A67"/>
+    <polygon points="0,-98 -38,0 38,0" fill="#5C9A78"/>
+    <polygon points="0,-58 -30,26 30,26" fill="#6BA888"/>
+  </g>
+  <g transform="translate(360 685) scale(0.78)">
+    <rect x="-7" y="0" width="14" height="72" fill="#4E7E5C"/>
+    <polygon points="0,-140 -48,-22 48,-22" fill="#4E8A67"/>
+    <polygon points="0,-98 -38,0 38,0" fill="#5C9A78"/>
+    <polygon points="0,-58 -30,26 30,26" fill="#6BA888"/>
+  </g>
+  <g transform="translate(1370 660) scale(0.9)">
+    <rect x="-7" y="0" width="14" height="72" fill="#4E7E5C"/>
+    <polygon points="0,-140 -48,-22 48,-22" fill="#4E8A67"/>
+    <polygon points="0,-98 -38,0 38,0" fill="#5C9A78"/>
+    <polygon points="0,-58 -30,26 30,26" fill="#6BA888"/>
+  </g>
+  <g transform="translate(1460 695) scale(0.64)">
+    <rect x="-7" y="0" width="14" height="72" fill="#4E7E5C"/>
+    <polygon points="0,-140 -48,-22 48,-22" fill="#4E8A67"/>
+    <polygon points="0,-98 -38,0 38,0" fill="#5C9A78"/>
+    <polygon points="0,-58 -30,26 30,26" fill="#6BA888"/>
+  </g>
+</svg>

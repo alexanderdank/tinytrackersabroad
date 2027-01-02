@@ -1,0 +1,21 @@
+/* Project-level tweaks on top of the pastel-green Blowfish scheme.
+   Keep theme files untouched; this file is loaded after the theme CSS. */
+
+::selection {
+  background-color: rgba(169, 216, 179, 0.55);
+  color: rgb(20, 32, 24);
+}
+
+.dark ::selection {
+  background-color: rgba(63, 122, 80, 0.6);
+  color: rgb(246, 250, 244);
+}
+
+.article-link--card {
+  border-radius: 1rem;
+  box-shadow: 0 12px 32px -20px rgba(43, 95, 61, 0.45);
+}
+
+.dark .article-link--card {
+  box-shadow: 0 12px 32px -20px rgba(0, 0, 0, 0.7);
+}

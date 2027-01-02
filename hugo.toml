@@ -1,5 +1,0 @@
-baseURL = "https://tinytrackersabroad.com/"
-locale = "en-us"
-title = "Tiny Trackers Abroad"
-theme = "ananke"
-enableRobotsTXT = true
