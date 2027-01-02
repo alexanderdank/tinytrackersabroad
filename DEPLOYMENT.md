@@ -50,13 +50,28 @@ Then create a second Worker for development:
 6. Add the build variable `HUGO_VERSION` = `0.174.0` (same version as production).
 7. Turn off preview / non-production branch builds for this Worker as well.
 8. Push to `dev` once. The `routes` entry in `wrangler.dev.jsonc` attaches the
-   custom domain `dev.tinytrackersabroad.com` automatically (it also remains
-   reachable at `tinytrackersabroad-dev.<your-subdomain>.workers.dev`).
+   custom domain `dev.tinytrackersabroad.com` automatically. `workers_dev` is
+   disabled so the dev site is only reachable through that hostname (not the
+   public `*.workers.dev` alias).
 
 If your Cloudflare zone cannot create `dev.tinytrackersabroad.com`, remove the
-`routes` block from `wrangler.dev.jsonc` and use the `workers.dev` URL instead;
-update `baseURL` in `config/development/hugo.toml` to that URL to keep canonical
-links accurate.
+`routes` block from `wrangler.dev.jsonc`, set `"workers_dev": true`, and update
+`baseURL` in `config/development/hugo.toml` to the `workers.dev` URL to keep
+canonical links accurate.
+
+### Restrict the dev site with Cloudflare Access
+
+The dev site is public unless protected. To limit it to your own email:
+
+1. Cloudflare dashboard → **Zero Trust** → **Access** → **Applications** →
+   **Add an application** → **Self-hosted**.
+2. Application name: `Tiny Trackers Abroad Dev`.
+3. Application domain: subdomain `dev`, domain `tinytrackersabroad.com`
+   (path left empty).
+4. Add a policy: action **Allow**, include **Emails** → your Cloudflare account
+   email (e.g. `alexander.dank@outlook.com`).
+5. Save. Log in with the one-time PIN sent to that email when visiting
+   `https://dev.tinytrackersabroad.com`.
 
 ## Day-to-day workflow
 
