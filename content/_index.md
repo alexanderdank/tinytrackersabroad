@@ -1,12 +1,9 @@
 ---
-title: "Content Placeholder"
-draft: false
-build:
-  render: never
-  list: never
-  publishResources: false
+title: "Home"
 ---
 
+# Welcome
 
-ipsum lorem
-ipsum
+Welcome to my website.
+
+Explore my [About](/about/) page or read my [Blog](/blog/) posts.
